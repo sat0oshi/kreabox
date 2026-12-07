@@ -1,0 +1,53 @@
+name: 🐛 Bug report
+description: Something broke or behaves strangely.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! English or French, both are fine.
+        Tip: export your world (☰ Menu → Exporter en fichier) and drop the `.json` file below. It makes most bugs reproducible in one click.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: And what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Create a world with seed ...
+        2. Turn on the AI God with these powers ...
+        3. Wait 5 minutes at 10x ...
+  - type: dropdown
+    id: version
+    attributes:
+      label: How do you run it?
+      options:
+        - Windows portable ZIP
+        - From source (npm start)
+        - Browser (GitHub Pages or npm run web)
+    validations:
+      required: true
+  - type: dropdown
+    id: ai
+    attributes:
+      label: AI involved?
+      options:
+        - No AI
+        - AI God
+        - Kingdom Brain
+        - Both
+  - type: input
+    id: setup
+    attributes:
+      label: OS, GPU, model
+      placeholder: Windows 11, RTX 4060 8 GB, qwen3.5:9b
+  - type: textarea
+    id: files
+    attributes:
+      label: World file, screenshots, logs
+      description: Drag and drop here. The desktop app writes errors to `%APPDATA%\KREAWORLD\diagnostic.log`.

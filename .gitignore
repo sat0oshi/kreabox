@@ -1,0 +1,24 @@
+node_modules/
+dist/
+out/
+
+# AI engine and models: downloaded, never committed (several GB)
+ai/
+IA/
+*.gguf
+
+# Builds
+KREABOX-Portable/
+KREABOX-win32-x64/
+*.zip
+
+# Local saves and logs
+*.kreaworld.json
+diagnostic.log
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

@@ -1,0 +1,45 @@
+{
+  "name": "kreabox",
+  "version": "2.3.0",
+  "description": "A pixel-art god game where a local LLM plays God. 100% offline, powered by Ollama.",
+  "author": "Karim Chisu (https://karimchisu.com)",
+  "license": "MIT",
+  "homepage": "https://github.com/sat0oshi/kreabox",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sat0oshi/kreabox.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sat0oshi/kreabox/issues"
+  },
+  "keywords": [
+    "god-game",
+    "sandbox",
+    "simulation",
+    "pixel-art",
+    "llm",
+    "local-llm",
+    "ollama",
+    "qwen",
+    "ai-agent",
+    "electron",
+    "worldbox"
+  ],
+  "main": "main.cjs",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "start:ai": "electron . --with-ai",
+    "setup-ai": "node scripts/setup-ai.mjs",
+    "web": "node scripts/serve-web.mjs",
+    "test": "node --test test/*.test.cjs",
+    "check": "node scripts/check-syntax.mjs",
+    "package:win": "npx --yes @electron/packager . KREABOX --platform=win32 --arch=x64 --icon=kreaworld.ico --out=dist --overwrite --ignore=^/docs --ignore=^/test --ignore=^/dist --ignore=^/ai --ignore=^/packaging --ignore=^/\\.github"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "electron": "42.11.18"
+  }
+}

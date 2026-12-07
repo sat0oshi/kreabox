@@ -1,0 +1,20 @@
+{
+  "dataset": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
+  "images": [
+    {
+      "file": "boat-rowboat.png",
+      "row_id": 74366,
+      "caption": "rowboat"
+    },
+    {
+      "file": "boat-fishing.png",
+      "row_id": 135644,
+      "caption": "fishing boat"
+    },
+    {
+      "file": "boat-sailboat.png",
+      "row_id": 300,
+      "caption": "sailboat"
+    }
+  ]
+}

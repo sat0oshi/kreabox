@@ -1,0 +1,256 @@
+{
+  "dataset": "https://huggingface.co/datasets/Angais/pixel-art-atlas-1.4m",
+  "license": "CC0-1.0 (see LICENSE and source provenance)",
+  "selection": [
+    {
+      "file": "automaton.png",
+      "row_id": 432580,
+      "caption": "humanoid robot"
+    },
+    {
+      "file": "human.png",
+      "row_id": 737274,
+      "caption": "villager"
+    },
+    {
+      "file": "elf.png",
+      "row_id": 1111363,
+      "caption": "elf"
+    },
+    {
+      "file": "dwarf.png",
+      "row_id": 711517,
+      "caption": "dwarf miner"
+    },
+    {
+      "file": "orc.png",
+      "row_id": 530142,
+      "caption": "orc warrior"
+    },
+    {
+      "file": "rabbit.png",
+      "row_id": 73612,
+      "caption": "rabbit"
+    },
+    {
+      "file": "deer.png",
+      "row_id": 3775,
+      "caption": "deer"
+    },
+    {
+      "file": "wolf.png",
+      "row_id": 82790,
+      "caption": "wolf"
+    },
+    {
+      "file": "fox.png",
+      "row_id": 3966,
+      "caption": "fox"
+    },
+    {
+      "file": "bear.png",
+      "row_id": 303867,
+      "caption": "brown bear"
+    },
+    {
+      "file": "cow.png",
+      "row_id": 153658,
+      "caption": "cow"
+    },
+    {
+      "file": "sheep.png",
+      "row_id": 114688,
+      "caption": "sheep"
+    },
+    {
+      "file": "chicken.png",
+      "row_id": 39552,
+      "caption": "chicken"
+    },
+    {
+      "file": "goat.png",
+      "row_id": 36529,
+      "caption": "goat"
+    },
+    {
+      "file": "cat.png",
+      "row_id": 86262,
+      "caption": "cat"
+    },
+    {
+      "file": "dog.png",
+      "row_id": 36747,
+      "caption": "dog"
+    },
+    {
+      "file": "lion.png",
+      "row_id": 75061,
+      "caption": "lion"
+    },
+    {
+      "file": "frog.png",
+      "row_id": 749,
+      "caption": "frog"
+    },
+    {
+      "file": "golem.png",
+      "row_id": 18086,
+      "caption": "crystal golem"
+    },
+    {
+      "file": "fairy.png",
+      "row_id": 670512,
+      "caption": "fairy"
+    },
+    {
+      "file": "knight.png",
+      "row_id": 1204996,
+      "caption": "knight"
+    },
+    {
+      "file": "archer.png",
+      "row_id": 642245,
+      "caption": "archer"
+    },
+    {
+      "file": "robot_soldier.png",
+      "row_id": 764025,
+      "caption": "robot soldier"
+    },
+    {
+      "file": "beacon.png",
+      "row_id": 388,
+      "caption": "force field generator"
+    },
+    {
+      "file": "crystal.png",
+      "row_id": 5737,
+      "caption": "crystal cluster"
+    },
+    {
+      "file": "foundry.png",
+      "row_id": 110885,
+      "caption": "drill press"
+    },
+    {
+      "file": "treant.png",
+      "row_id": 498020,
+      "caption": "moss golem"
+    },
+    {
+      "file": "phoenix.png",
+      "row_id": 8570,
+      "caption": "phoenix"
+    },
+    {
+      "file": "greenhouse.png",
+      "row_id": 612216,
+      "caption": "greenhouse"
+    },
+    {
+      "file": "tower.png",
+      "row_id": 112446,
+      "caption": "watchtower"
+    },
+    {
+      "file": "scorpion.png",
+      "row_id": 72561,
+      "caption": "scorpion"
+    },
+    {
+      "file": "snake.png",
+      "row_id": 193073,
+      "caption": "snake"
+    },
+    {
+      "file": "penguin.png",
+      "row_id": 123368,
+      "caption": "penguin"
+    },
+    {
+      "file": "crocodile.png",
+      "row_id": 76108,
+      "caption": "crocodile"
+    },
+    {
+      "file": "butterfly.png",
+      "row_id": 790,
+      "caption": "butterfly"
+    },
+    {
+      "file": "bee.png",
+      "row_id": 5265,
+      "caption": "bee"
+    },
+    {
+      "file": "raccoon.png",
+      "row_id": 709,
+      "caption": "raccoon"
+    },
+    {
+      "file": "monkey.png",
+      "row_id": 96871,
+      "caption": "monkey"
+    },
+    {
+      "file": "crab.png",
+      "row_id": 326681,
+      "caption": "crab"
+    },
+    {
+      "file": "turtle.png",
+      "row_id": 7088,
+      "caption": "turtle"
+    },
+    {
+      "file": "hyena.png",
+      "row_id": 851955,
+      "caption": "hyena"
+    },
+    {
+      "file": "capybara.png",
+      "row_id": 47064,
+      "caption": "capybara"
+    },
+    {
+      "file": "piranha.png",
+      "row_id": 1348,
+      "caption": "piranha"
+    },
+    {
+      "file": "druid.png",
+      "row_id": 639672,
+      "caption": "druid"
+    },
+    {
+      "file": "ghost.png",
+      "row_id": 47590,
+      "caption": "ghost"
+    },
+    {
+      "file": "bandit.png",
+      "row_id": 738778,
+      "caption": "bandit"
+    },
+    {
+      "file": "fire_elemental.png",
+      "row_id": 253219,
+      "caption": "fire elemental"
+    },
+    {
+      "file": "ice_elemental.png",
+      "row_id": 1091948,
+      "caption": "ice elemental"
+    },
+    {
+      "file": "wisp.png",
+      "row_id": 8481,
+      "caption": "will-o-wisp"
+    },
+    {
+      "file": "crystalian.png",
+      "row_id": 18086,
+      "caption": "crystal golem"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "pixelfx": {
+    "source": "https://github.com/patch-gg/pixelfx",
+    "version": "0.3.1",
+    "license": "MIT",
+    "exports": [
+      "confetti",
+      "energy-core",
+      "healing-bloom",
+      "zap-hit",
+      "hit-spark",
+      "frost-nova",
+      "blessing",
+      "heal",
+      "campfire",
+      "small-explosion",
+      "portal"
+    ],
+    "render": "18 fps, transparent, no actor; original effect code unchanged"
+  },
+  "kenney": {
+    "source": "https://kenney.nl/assets/medieval-rts",
+    "mirror": "https://github.com/meehow/medievalRTS",
+    "license": "CC0",
+    "files": [
+      {
+        "file": "medievalStructure_03.png",
+        "sha256": "a171320299e0361647ff21fbf01f9c0d3e6f89636e336ca8653fda2a405652b5"
+      },
+      {
+        "file": "medievalStructure_04.png",
+        "sha256": "0a341c6e7bbfc0f933e357a5ef89ab2a074d09ecbfb43f44d4f600519feff1aa"
+      },
+      {
+        "file": "medievalStructure_05.png",
+        "sha256": "7bcdd57ea331f66b6f494f2a95827169158d026b14de2e514e0a568856fa0f8d"
+      },
+      {
+        "file": "medievalStructure_06.png",
+        "sha256": "e8dc83b68ecfcec731bfbdf30dd6872601e2d0dc6cd4b29b96d6ac40494027a5"
+      },
+      {
+        "file": "medievalStructure_07.png",
+        "sha256": "2f04ff9f1f09b2a5193e198458c55de262d9dc4caf5dcb6d732aebc576c068bc"
+      },
+      {
+        "file": "medievalStructure_09.png",
+        "sha256": "1ddfce95144717d6753e42a659d470d100a72ecdc7a7155acedbd50c30177fe6"
+      },
+      {
+        "file": "medievalStructure_13.png",
+        "sha256": "7b4678bf7efe181677dc4d07089d6164e503ef11bff76cad52c9117e3003e326"
+      },
+      {
+        "file": "medievalStructure_16.png",
+        "sha256": "4865bed60854dbadf4e97648951c779500d27c50292cf5029e9af74f25b9c326"
+      },
+      {
+        "file": "medievalStructure_17.png",
+        "sha256": "3dada13eec2b65b597bfd878b172f18d8bf5061811fe35116d892dbd8da9e5b9"
+      },
+      {
+        "file": "medievalStructure_18.png",
+        "sha256": "e08d580e2b378f2c3fd207c13ad08d1581b16bd96dcd3316f9d2df8495420cfb"
+      },
+      {
+        "file": "medievalStructure_19.png",
+        "sha256": "e7ad2cfed41b412f7e0e8cbef4fd11760d3b9e6c27e7121ae62eb77f17c723e5"
+      },
+      {
+        "file": "medievalStructure_20.png",
+        "sha256": "4b4aca606fb15f20d7e5f88daf6f68a03b855b4b6d51aac889d4cece6647f28b"
+      },
+      {
+        "file": "medievalStructure_21.png",
+        "sha256": "ec048d2ec18a161d8237b150959b05443ca58ecca1c49bdd6478d7fbaca956f6"
+      },
+      {
+        "file": "medievalStructure_22.png",
+        "sha256": "3bd933ebd2d45022ddd03c4abca5430ba3d904ba35f727e5706ff788f68ecf34"
+      },
+      {
+        "file": "medievalStructure_23.png",
+        "sha256": "a5ec9c6c026d4022ccbfdc339e8348714edd0e59c0f8a9a077e01c0ff35626d3"
+      }
+    ],
+    "modifications": "None; runtime display and scaling only"
+  }
+}

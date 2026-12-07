@@ -1,0 +1,28 @@
+name: ✨ Idea or feature
+description: A new power, people, mechanic, AI behavior...
+labels: [idea]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should happen in the game? Why would it be fun?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      multiple: true
+      options:
+        - AI God / Kingdom Brain
+        - Gameplay / simulation
+        - Art / visuals
+        - Interface / translation
+        - Platform / build
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contribution
+      options:
+        - label: I'd like to work on this myself
